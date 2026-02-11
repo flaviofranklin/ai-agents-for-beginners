@@ -1,10 +1,10 @@
-pillow==11.0.0
+pillow==12.1.1
 azure-ai-inference~=1.0.0b8
 mistralai~=0.4.2
 python-dotenv~=1.0.1
 ipykernel~=6.29.5
 openai
-semantic-kernel~=1.20.0
+semantic-kernel~=1.39.4
 autogen-ext[azure]
 autogen-core~=0.4.5
 autogen-agentchat
